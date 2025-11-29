@@ -1,0 +1,780 @@
+/* MadCap Table Style: */
+
+/*<meta Version="9" />*/
+
+mcTableStyle
+{
+	name: ContentMagicTables;
+	border-collapse: separate;
+	border-left-style: solid;
+	border-left-width: 1px;
+	border-left-color: #dcdcdc;
+	border-right-style: solid;
+	border-right-width: 1px;
+	border-right-color: #dcdcdc;
+	border-top-style: solid;
+	border-top-width: 1px;
+	border-top-color: #dcdcdc;
+	border-bottom-style: solid;
+	border-bottom-width: 1px;
+	border-bottom-color: #dcdcdc;
+	max-id: 4;
+	cell-padding-left: 6px;
+	cell-padding-right: 6px;
+	cell-padding-top: 6px;
+	cell-padding-bottom: 6px;
+	border-top-left-radius: 10px;
+	border-top-right-radius: 10px;
+	border-bottom-right-radius: 10px;
+	border-bottom-left-radius: 10px;
+}
+
+mcTableColumnStyle
+{
+	span: 1;
+	separator-style: solid;
+	separator-width: 1px;
+	separator-color: #000000;
+	name: Column1;
+	id: 0;
+}
+
+mcTableHeadStyle
+{
+	span: 1;
+	separator-style: solid;
+	separator-width: 1px;
+	separator-color: #dcdcdc;
+	name: Header1;
+	id: 2;
+	background-color: #00008b;
+	color: #f5f5f5;
+}
+
+mcTableBodyStyle
+{
+	span: 1;
+	separator-style: solid;
+	separator-width: 1px;
+	separator-color: #696969;
+	name: Body1;
+	id: 1;
+	background-color: #f5f5f5;
+	type: Automatic;
+	font-family: Calibri;
+	color: #696969;
+}
+
+mcTableBodyStyle
+{
+	span: 1;
+	id: 4;
+	name: Body2;
+	separator-style: solid;
+	separator-width: 1px;
+	separator-color: #696969;
+	font-size: 16px;
+	font-family: Calibri;
+	color: #696969;
+}
+
+mcTableFootStyle
+{
+	span: 1;
+	separator-style: solid;
+	separator-width: 1px;
+	separator-color: #000000;
+	name: Footer1;
+	id: 3;
+}
+
+
+/* Cell Styles: */
+ 
+.TableStyle-ContentMagicTables
+{
+	border-collapse: separate;
+	border-left-style: solid;
+	border-left-color: #dcdcdc;
+	border-left-width: 1px;
+	border-right-style: solid;
+	border-right-color: #dcdcdc;
+	border-right-width: 1px;
+	border-top-style: solid;
+	border-top-color: #dcdcdc;
+	border-top-width: 1px;
+	border-bottom-style: solid;
+	border-bottom-color: #dcdcdc;
+	border-bottom-width: 1px;
+	border-top-left-radius: 10px;
+	border-top-right-radius: 10px;
+	border-bottom-right-radius: 10px;
+	border-bottom-left-radius: 10px;
+	border-spacing: 0px 0px;
+}
+
+.TableStyle-ContentMagicTables-Column-Column1
+{
+	
+}
+
+.TableStyle-ContentMagicTables-Head-Header1
+{
+	
+}
+
+.TableStyle-ContentMagicTables-HeadI-Column1-Header1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #f5f5f5;
+	background-color: #00008b;
+}
+
+.TableStyle-ContentMagicTables-HeadI-Column1-Header1 p
+{
+	color: #f5f5f5;
+}
+
+.TableStyle-ContentMagicTables-HeadE-Column1-Header1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	border-right-width: 1px;
+	border-right-color: #000000;
+	border-right-style: solid;
+	color: #f5f5f5;
+	background-color: #00008b;
+	border-bottom-width: 1px;
+	border-bottom-color: #dcdcdc;
+	border-bottom-style: solid;
+}
+
+.TableStyle-ContentMagicTables-HeadE-Column1-Header1 p
+{
+	color: #f5f5f5;
+}
+
+.TableStyle-ContentMagicTables-HeadF-Column1-Header1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #f5f5f5;
+	background-color: #00008b;
+	border-bottom-width: 1px;
+	border-bottom-color: #dcdcdc;
+	border-bottom-style: solid;
+}
+
+.TableStyle-ContentMagicTables-HeadF-Column1-Header1 p
+{
+	color: #f5f5f5;
+}
+
+.TableStyle-ContentMagicTables-HeadH-Column1-Header1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	border-right-width: 1px;
+	border-right-color: #000000;
+	border-right-style: solid;
+	color: #f5f5f5;
+	background-color: #00008b;
+}
+
+.TableStyle-ContentMagicTables-HeadH-Column1-Header1 p
+{
+	color: #f5f5f5;
+}
+
+.TableStyle-ContentMagicTables-HeadD-Column1-Header1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #f5f5f5;
+	background-color: #00008b;
+	border-bottom-width: 1px;
+	border-bottom-color: #dcdcdc;
+	border-bottom-style: solid;
+}
+
+.TableStyle-ContentMagicTables-HeadD-Column1-Header1 p
+{
+	color: #f5f5f5;
+}
+
+.TableStyle-ContentMagicTables-HeadC-Column1-Header1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #f5f5f5;
+	background-color: #00008b;
+}
+
+.TableStyle-ContentMagicTables-HeadC-Column1-Header1 p
+{
+	color: #f5f5f5;
+}
+
+.TableStyle-ContentMagicTables-HeadB-Column1-Header1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	border-right-width: 1px;
+	border-right-color: #000000;
+	border-right-style: solid;
+	color: #f5f5f5;
+	background-color: #00008b;
+}
+
+.TableStyle-ContentMagicTables-HeadB-Column1-Header1 p
+{
+	color: #f5f5f5;
+}
+
+.TableStyle-ContentMagicTables-HeadA-Column1-Header1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #f5f5f5;
+	background-color: #00008b;
+}
+
+.TableStyle-ContentMagicTables-HeadA-Column1-Header1 p
+{
+	color: #f5f5f5;
+}
+
+.TableStyle-ContentMagicTables-HeadG-Column1-Header1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #f5f5f5;
+	background-color: #00008b;
+}
+
+.TableStyle-ContentMagicTables-HeadG-Column1-Header1 p
+{
+	color: #f5f5f5;
+}
+
+.TableStyle-ContentMagicTables-Foot-Footer1
+{
+	
+}
+
+.TableStyle-ContentMagicTables-FootI-Column1-Footer1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+}
+
+.TableStyle-ContentMagicTables-FootI-Column1-Footer1 p
+{
+	
+}
+
+.TableStyle-ContentMagicTables-FootE-Column1-Footer1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	border-right-width: 1px;
+	border-right-color: #000000;
+	border-right-style: solid;
+	border-top-width: 1px;
+	border-top-color: #000000;
+	border-top-style: solid;
+}
+
+.TableStyle-ContentMagicTables-FootE-Column1-Footer1 p
+{
+	
+}
+
+.TableStyle-ContentMagicTables-FootF-Column1-Footer1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	border-top-width: 1px;
+	border-top-color: #000000;
+	border-top-style: solid;
+}
+
+.TableStyle-ContentMagicTables-FootF-Column1-Footer1 p
+{
+	
+}
+
+.TableStyle-ContentMagicTables-FootH-Column1-Footer1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	border-right-width: 1px;
+	border-right-color: #000000;
+	border-right-style: solid;
+}
+
+.TableStyle-ContentMagicTables-FootH-Column1-Footer1 p
+{
+	
+}
+
+.TableStyle-ContentMagicTables-FootD-Column1-Footer1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	border-top-width: 1px;
+	border-top-color: #000000;
+	border-top-style: solid;
+}
+
+.TableStyle-ContentMagicTables-FootD-Column1-Footer1 p
+{
+	
+}
+
+.TableStyle-ContentMagicTables-FootC-Column1-Footer1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+}
+
+.TableStyle-ContentMagicTables-FootC-Column1-Footer1 p
+{
+	
+}
+
+.TableStyle-ContentMagicTables-FootB-Column1-Footer1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	border-right-width: 1px;
+	border-right-color: #000000;
+	border-right-style: solid;
+}
+
+.TableStyle-ContentMagicTables-FootB-Column1-Footer1 p
+{
+	
+}
+
+.TableStyle-ContentMagicTables-FootA-Column1-Footer1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+}
+
+.TableStyle-ContentMagicTables-FootA-Column1-Footer1 p
+{
+	
+}
+
+.TableStyle-ContentMagicTables-FootG-Column1-Footer1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+}
+
+.TableStyle-ContentMagicTables-FootG-Column1-Footer1 p
+{
+	
+}
+
+.TableStyle-ContentMagicTables-Body-Body1
+{
+	
+}
+
+.TableStyle-ContentMagicTables-BodyI-Column1-Body1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	font-family: Calibri;
+	background-color: #f5f5f5;
+}
+
+.TableStyle-ContentMagicTables-BodyI-Column1-Body1 p
+{
+	color: #696969;
+	font-family: Calibri;
+}
+
+.TableStyle-ContentMagicTables-BodyE-Column1-Body1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	font-family: Calibri;
+	background-color: #f5f5f5;
+	border-bottom-width: 1px;
+	border-bottom-color: #696969;
+	border-bottom-style: solid;
+	border-right-width: 1px;
+	border-right-color: #000000;
+	border-right-style: solid;
+}
+
+.TableStyle-ContentMagicTables-BodyE-Column1-Body1 p
+{
+	color: #696969;
+	font-family: Calibri;
+}
+
+.TableStyle-ContentMagicTables-BodyF-Column1-Body1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	font-family: Calibri;
+	background-color: #f5f5f5;
+	border-bottom-width: 1px;
+	border-bottom-color: #696969;
+	border-bottom-style: solid;
+}
+
+.TableStyle-ContentMagicTables-BodyF-Column1-Body1 p
+{
+	color: #696969;
+	font-family: Calibri;
+}
+
+.TableStyle-ContentMagicTables-BodyH-Column1-Body1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	font-family: Calibri;
+	background-color: #f5f5f5;
+	border-right-width: 1px;
+	border-right-color: #000000;
+	border-right-style: solid;
+}
+
+.TableStyle-ContentMagicTables-BodyH-Column1-Body1 p
+{
+	color: #696969;
+	font-family: Calibri;
+}
+
+.TableStyle-ContentMagicTables-BodyD-Column1-Body1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	font-family: Calibri;
+	background-color: #f5f5f5;
+	border-bottom-width: 1px;
+	border-bottom-color: #696969;
+	border-bottom-style: solid;
+}
+
+.TableStyle-ContentMagicTables-BodyD-Column1-Body1 p
+{
+	color: #696969;
+	font-family: Calibri;
+}
+
+.TableStyle-ContentMagicTables-BodyC-Column1-Body1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	font-family: Calibri;
+	background-color: #f5f5f5;
+}
+
+.TableStyle-ContentMagicTables-BodyC-Column1-Body1 p
+{
+	color: #696969;
+	font-family: Calibri;
+}
+
+.TableStyle-ContentMagicTables-BodyB-Column1-Body1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	font-family: Calibri;
+	background-color: #f5f5f5;
+	border-right-width: 1px;
+	border-right-color: #000000;
+	border-right-style: solid;
+}
+
+.TableStyle-ContentMagicTables-BodyB-Column1-Body1 p
+{
+	color: #696969;
+	font-family: Calibri;
+}
+
+.TableStyle-ContentMagicTables-BodyA-Column1-Body1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	font-family: Calibri;
+	background-color: #f5f5f5;
+}
+
+.TableStyle-ContentMagicTables-BodyA-Column1-Body1 p
+{
+	color: #696969;
+	font-family: Calibri;
+}
+
+.TableStyle-ContentMagicTables-BodyG-Column1-Body1
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	font-family: Calibri;
+	background-color: #f5f5f5;
+}
+
+.TableStyle-ContentMagicTables-BodyG-Column1-Body1 p
+{
+	color: #696969;
+	font-family: Calibri;
+}
+
+.TableStyle-ContentMagicTables-Body-Body2
+{
+	
+}
+
+.TableStyle-ContentMagicTables-BodyI-Column1-Body2
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	font-family: Calibri;
+	font-size: 16px;
+}
+
+.TableStyle-ContentMagicTables-BodyI-Column1-Body2 p
+{
+	color: #696969;
+	font-family: Calibri;
+	font-size: 16px;
+}
+
+.TableStyle-ContentMagicTables-BodyE-Column1-Body2
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	font-family: Calibri;
+	font-size: 16px;
+	border-bottom-width: 1px;
+	border-bottom-color: #696969;
+	border-bottom-style: solid;
+	border-right-width: 1px;
+	border-right-color: #000000;
+	border-right-style: solid;
+}
+
+.TableStyle-ContentMagicTables-BodyE-Column1-Body2 p
+{
+	color: #696969;
+	font-family: Calibri;
+	font-size: 16px;
+}
+
+.TableStyle-ContentMagicTables-BodyF-Column1-Body2
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	font-family: Calibri;
+	font-size: 16px;
+	border-bottom-width: 1px;
+	border-bottom-color: #696969;
+	border-bottom-style: solid;
+}
+
+.TableStyle-ContentMagicTables-BodyF-Column1-Body2 p
+{
+	color: #696969;
+	font-family: Calibri;
+	font-size: 16px;
+}
+
+.TableStyle-ContentMagicTables-BodyH-Column1-Body2
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	font-family: Calibri;
+	font-size: 16px;
+	border-right-width: 1px;
+	border-right-color: #000000;
+	border-right-style: solid;
+}
+
+.TableStyle-ContentMagicTables-BodyH-Column1-Body2 p
+{
+	color: #696969;
+	font-family: Calibri;
+	font-size: 16px;
+}
+
+.TableStyle-ContentMagicTables-BodyD-Column1-Body2
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	font-family: Calibri;
+	font-size: 16px;
+	border-bottom-width: 1px;
+	border-bottom-color: #696969;
+	border-bottom-style: solid;
+}
+
+.TableStyle-ContentMagicTables-BodyD-Column1-Body2 p
+{
+	color: #696969;
+	font-family: Calibri;
+	font-size: 16px;
+}
+
+.TableStyle-ContentMagicTables-BodyC-Column1-Body2
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	font-family: Calibri;
+	font-size: 16px;
+}
+
+.TableStyle-ContentMagicTables-BodyC-Column1-Body2 p
+{
+	color: #696969;
+	font-family: Calibri;
+	font-size: 16px;
+}
+
+.TableStyle-ContentMagicTables-BodyB-Column1-Body2
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	font-family: Calibri;
+	font-size: 16px;
+	border-right-width: 1px;
+	border-right-color: #000000;
+	border-right-style: solid;
+}
+
+.TableStyle-ContentMagicTables-BodyB-Column1-Body2 p
+{
+	color: #696969;
+	font-family: Calibri;
+	font-size: 16px;
+}
+
+.TableStyle-ContentMagicTables-BodyA-Column1-Body2
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	font-family: Calibri;
+	font-size: 16px;
+}
+
+.TableStyle-ContentMagicTables-BodyA-Column1-Body2 p
+{
+	color: #696969;
+	font-family: Calibri;
+	font-size: 16px;
+}
+
+.TableStyle-ContentMagicTables-BodyG-Column1-Body2
+{
+	padding-left: 6px;
+	padding-right: 6px;
+	padding-top: 6px;
+	padding-bottom: 6px;
+	color: #696969;
+	font-family: Calibri;
+	font-size: 16px;
+}
+
+.TableStyle-ContentMagicTables-BodyG-Column1-Body2 p
+{
+	color: #696969;
+	font-family: Calibri;
+	font-size: 16px;
+}
+
+

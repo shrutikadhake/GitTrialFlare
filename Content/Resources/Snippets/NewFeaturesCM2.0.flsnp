@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">
+    <body>
+        <h3><a name="Rich"></a>Rich Text Editor</h3>
+        <p>Use the HTML and Javascript based content editor to work on content and multimedia.</p>
+        <h3><a name="Project"></a>Project Import Wizard</h3>
+        <p>Import other <MadCap:variable name="General.ProductName" /> projects and use them as is or use specific parts.</p>
+        <h3><a name="Automati"></a>Automation</h3>
+        <p>Automate <MadCap:variable name="General.ProductName" /> build and delivery.</p>
+        <h3>Feature4</h3>
+        <p>Feature4 is added for snippet demo.</p>
+    </body>
+</html>

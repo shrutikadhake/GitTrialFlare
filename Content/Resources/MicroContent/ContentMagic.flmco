@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MicroContentSet Comment="Default micro content set." xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" MadCap:isSortedByPhrase="True">
+    <MicroContent id="projects">
+        <MicroContentPhrase>Projects</MicroContentPhrase>
+        <MicroContentPhrase>How to create project</MicroContentPhrase>
+        <MicroContentPhrase>project</MicroContentPhrase>
+        <MicroContentPhrase>contentemagic projects</MicroContentPhrase>
+        <MicroContentResponse href="../../User Guide/creatingprojects.htm#microcontent1" />
+    </MicroContent>
+    <MicroContent id="new-features">
+        <MicroContentPhrase>New features</MicroContentPhrase>
+        <MicroContentResponse href="../../Release Notes/contentmagic-releasenotes.htm#v2.0" />
+    </MicroContent>
+    <MicroContent id="mc-from-scratch">
+        <MicroContentPhrase>MC from scratch</MicroContentPhrase>
+        <MicroContentResponse>
+            <xhtml:html xmlns:xhtml="http://www.w3.org/1999/xhtml">
+                <xhtml:body>
+                    <xhtml:p>Sample microcontent</xhtml:p>
+                </xhtml:body>
+            </xhtml:html>
+        </MicroContentResponse>
+    </MicroContent>
+</MicroContentSet>

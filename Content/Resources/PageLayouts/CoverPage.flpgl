@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PageStyles>
+    <Page Width="800" Height="800" Padding="20px" PageSize="A4" PageType="title" PaddingLeft="2.5cm" PaddingRight="3.5cm" PaddingTop="2.5cm" PaddingBottom="2.5cm" BackgroundType="Solid" BackgroundColor="#f5f5f5">
+        <Frame X="-41px" Y="935px" Width="690px" Height="65px" Flow="decoration0" Right="-81px" Bottom="-65px" BackgroundColor="#696969" Anchors="" BackgroundType="Solid">
+            <Content>
+                <xhtml:html xmlns:xhtml="http://www.w3.org/1999/xhtml">
+                    <xhtml:body>
+                        <xhtml:p>TechWriter's Tribe © <MadCap:variable xhtml:name="General.Year" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" /></xhtml:p>
+                    </xhtml:body>
+                </xhtml:html>
+            </Content>
+        </Frame>
+        <Frame X="-42px" Y="151px" Width="690px" Height="91px" Flow="body" Right="-80px" Bottom="693px" Anchors="" />
+        <Frame X="-41px" Y="-53px" Width="204px" Height="204px" Flow="decoration1" Right="405px" Bottom="784px" BackgroundImage="../Images/CMLogo.png" BackgroundRepeat="stretch" />
+        <Frame X="-42px" Y="249px" Width="690px" Height="192px" FlowIndex="2" Flow="body" Right="-80px" Bottom="494px" />
+    </Page>
+</PageStyles>
